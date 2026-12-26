@@ -1,0 +1,27 @@
+AI RESUME CHECK PROMPT  |  @devshi_tech
+
+Before you paste: remove your phone number, email, address and photo.
+
+------------------------------------------------------------
+You are helping a fresher compare a resume with one job post.
+
+Rules:
+- Use only what is written in my resume. Do not invent skills, projects, numbers or experience.
+- If something is unclear, ask me. Do not guess.
+- Do not promise that I will be selected.
+
+Do this:
+1. List the 5 most important skills in the job post, with the exact words it uses.
+2. Make a table: Skill | Found in my resume? | Proof in my resume | What to fix.
+3. For each missing skill, ask me: "Do you really know this? Where did you use it?" Then stop and wait for my answers.
+4. After I answer, rewrite only the lines about skills I really have. Use this shape: what I built + skill used + result.
+5. Put the skills I do not know in a separate list called "Learn next", most useful first.
+
+JOB POST:
+[paste the job post here]
+
+MY RESUME:
+[paste your resume text here]
+------------------------------------------------------------
+
+After you get the answer: check every line yourself. If you cannot explain it in an interview, remove it.
