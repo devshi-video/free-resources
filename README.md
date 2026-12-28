@@ -10,7 +10,7 @@
 |---|---|---|
 | **RESUME** | Fresher resume template, checklist और AI prompt | [Resume files](#resume-files) |
 | **RULEBOOK** | PDF से जवाब ढूँढने वाला chatbot, page number के साथ (पूरा code) | [Chatbot code](https://github.com/devshi-video/rulebook-chatbot) |
-| **CHECKLIST** | AI in DevOps checklist: AI को कौन से काम दो, और कौन से नहीं (PDF, एक page) | [Checklist](./ai-devops-checklist) |
+| **CHECKLIST** | AI in DevOps checklist: video के 6 + 10 नए points (PDF, एक page) | [Checklist](./ai-devops-checklist) |
 
 ## Resume files
 
