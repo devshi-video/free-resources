@@ -1,0 +1,35 @@
+# Deploy only after a person approves.
+# Save as .github/workflows/deploy.yml in your repo.
+#
+# Setup, once: Settings > Environments > New environment > "production"
+#   1. Turn on "Required reviewers" and add your approvers.
+#   2. Turn on "Prevent self-review".
+#   3. Turn off the option that lets administrators bypass the rules.
+#
+# Note: on the Free, Pro and Team plans, required reviewers work only in PUBLIC repos.
+# Private repos need GitHub Enterprise. Without reviewers set, this job does NOT wait.
+name: deploy
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run tests
+        run: echo "Replace this line with your test command"
+
+  deploy:
+    needs: test
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy
+        run: echo "Replace this line with your deploy command"
