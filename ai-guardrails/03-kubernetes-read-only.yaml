@@ -1,0 +1,35 @@
+# Read-only Kubernetes access for an AI tool, in ONE namespace.
+# Change "dev" to your namespace. Try it in a test cluster first.
+#
+# Apply:  kubectl apply -f 03-kubernetes-read-only.yaml
+#
+# Check (expected answer after the arrow):
+#   kubectl auth can-i list pods     --as=system:serviceaccount:dev:ai-reader -n dev   -> yes
+#   kubectl auth can-i delete pods   --as=system:serviceaccount:dev:ai-reader -n dev   -> no
+#   kubectl auth can-i get secrets   --as=system:serviceaccount:dev:ai-reader -n dev   -> no
+#
+# Token for one hour:  kubectl create token ai-reader -n dev --duration=1h
+# Remove access:       kubectl delete rolebinding ai-reader-view -n dev
+#
+# "view" is a built-in role. By default it does not show Secrets, but it does show
+# logs and ConfigMaps, and people sometimes put passwords there. Check them first.
+# Your cluster may have added more permissions to "view", so always run the checks.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: ai-reader
+  namespace: dev
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: ai-reader-view
+  namespace: dev
+subjects:
+  - kind: ServiceAccount
+    name: ai-reader
+    namespace: dev
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: view

@@ -2,7 +2,7 @@
 
 मेरे videos में जो free files, code और templates हैं, वो सब यहाँ मिलेंगे।
 
-**YouTube:** [@devshi_tech](https://www.youtube.com/@devshi_tech) | **Instagram:** [devshitech](https://www.instagram.com/devshitech)
+**YouTube:** [@devshi_tech](https://www.youtube.com/@devshi_tech) | **Instagram:** [devshi_tech](https://www.instagram.com/devshi_tech)
 
 ## आपने कौन सा keyword comment किया?
 
@@ -11,6 +11,7 @@
 | **RESUME** | Fresher resume template, checklist और AI prompt | [Resume files](#resume-files) |
 | **RULEBOOK** | PDF से जवाब ढूँढने वाला chatbot, page number के साथ (पूरा code) | [Chatbot code](https://github.com/devshi-video/rulebook-chatbot) |
 | **CHECKLIST** | AI in DevOps checklist: video के 6 + 10 नए points (PDF, एक page) | [Checklist](./ai-devops-checklist) |
+| **GUARDRAILS** | AI को production से safe रखने के 8 templates | [AI Guardrails](./ai-guardrails/) |
 
 ## Resume files
 
