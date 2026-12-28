@@ -12,6 +12,7 @@
 | **RULEBOOK** | PDF से जवाब ढूँढने वाला chatbot, page number के साथ (पूरा code) | [Chatbot code](https://github.com/devshi-video/rulebook-chatbot) |
 | **CHECKLIST** | AI in DevOps checklist: video के 6 + 10 नए points (PDF, एक page) | [Checklist](./ai-devops-checklist) |
 | **GUARDRAILS** | AI को production से safe रखने के 8 templates | [AI Guardrails](./ai-guardrails/) |
+| **PROMPT** | DevOps के लिए 10 copy-paste AI prompts | [DevOps Prompts](./devops-prompts/) |
 
 ## Resume files
 
